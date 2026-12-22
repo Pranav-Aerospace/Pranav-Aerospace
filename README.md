@@ -165,50 +165,6 @@ Comparative research into technology adoption across the aerospace aftermarket s
 
 ---
 
-## 🔬 Upcoming Engineering Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🚁 RotorTrack</h3>
-
-<img src="https://img.shields.io/badge/STATUS-PLANNED-F59E0B?style=flat-square"/>
-
-<p><b>Helicopter Fleet Maintenance Management</b></p>
-
-<ul>
-<li>Fleet operations dashboard</li>
-<li>Digital flight logbook</li>
-<li>Component lifecycle tracking</li>
-<li>Maintenance scheduling</li>
-<li>Inspection workflows</li>
-</ul>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>🛠️ AeroQual</h3>
-
-<img src="https://img.shields.io/badge/STATUS-PLANNED-F59E0B?style=flat-square"/>
-
-<p><b>Aircraft Assembly & Quality Management</b></p>
-
-<ul>
-<li>Interactive tooling designs</li>
-<li>Mechanical assembly workflows</li>
-<li>Dimensional inspection</li>
-<li>Defect management</li>
-<li>Quality analytics</li>
-</ul>
-
-</td>
-</tr>
-</table>
-
----
-
 ## 📡 Mission Control | GitHub Analytics
 
 <div align="center">
