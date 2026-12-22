@@ -1,42 +1,38 @@
 
 <div align="center">
 
-<!-- COSMIC HEADER -->
+<!-- HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,25:090979,50:6D28D9,75:0284C7,100:22D3EE&height=250&section=header&text=Pranav%20Shankar%20Inamdar&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Engineering%20Beyond%20Boundaries&descAlignY=57&descSize=20"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:1E3A8A,50:2563EB,75:0891B2,100:7C3AED&height=240&section=header&text=Pranav%20Shankar%20Inamdar&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Engineering%20Beyond%20Boundaries&descAlignY=58&descSize=20"/>
 
 <!-- ANIMATED TYPING -->
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=850&lines=Aerospace+Engineering;Exploring+the+Final+Frontier;Aircraft+Design+%26+Simulation;Space+Systems+%26+Satellite+Technology;Aviation+%26+Engineering+Innovation;From+the+Atmosphere+to+the+Cosmos" alt="Typing SVG"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Aerospace+Engineering;Aircraft+Design+%26+Simulation;Space+Systems+%26+Satellite+Technology;Aviation+%26+Engineering+Innovation;Engineering+Beyond+Boundaries" alt="Aerospace Engineering"/>
 
 <br/>
 
-<!-- ANIMATED SPACE VISUAL -->
+<!-- AIRCRAFT BANNER -->
 
-<img src="https://media.giphy.com/media/FlodpfQUBSp20/giphy.gif" width="100%" alt="Space animation"/>
+<img width="100%" src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&h=500&q=85" alt="Aircraft flying above the clouds"/>
 
 <br/><br/>
 
-![Aerospace](https://img.shields.io/badge/✈_Aerospace-Engineering-7C3AED?style=for-the-badge)
-![Space](https://img.shields.io/badge/🛰_Space-Systems-0284C7?style=for-the-badge)
-![Aviation](https://img.shields.io/badge/🚀_Aviation-Technology-EA580C?style=for-the-badge)
-![Innovation](https://img.shields.io/badge/⚡_Engineering-Innovation-059669?style=for-the-badge)
+![Aerospace](https://img.shields.io/badge/Aerospace-Engineering-2563EB?style=for-the-badge)
+![Aeronautics](https://img.shields.io/badge/Aeronautics-Design-7C3AED?style=for-the-badge)
+![Space](https://img.shields.io/badge/Space-Systems-0891B2?style=for-the-badge)
+![Aviation](https://img.shields.io/badge/Aviation-Technology-EA580C?style=for-the-badge)
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Pranav-Aerospace&color=blueviolet&style=for-the-badge&label=PROFILE+EXPLORERS"/>
+<img src="https://komarev.com/ghpvc/?username=Pranav-Aerospace&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
+## ✈️ About Me
 
-## 🌌 About Me — Beyond the Horizon
-
-<img align="right" width="220" src="https://media.giphy.com/media/U3qYN8S0j3bpK/giphy.gif" alt="Space animation"/>
+<img align="right" width="280" src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=600&q=85" alt="Aircraft"/>
 
 Passionate about exploring the intersection of **aerospace engineering, computational simulation, aviation technology and space systems.**
 
@@ -44,42 +40,28 @@ Driven by curiosity to understand how aircraft, spacecraft and complex engineeri
 
 Interested in transforming engineering concepts into practical solutions through computational modeling, simulation, research and innovation.
 
-- 🛰️ Exploring space systems and satellite technology.
-- ✈️ Understanding aircraft design and flight dynamics.
-- ⚙️ Analyzing complex mechanical and structural systems.
-- 🌍 Exploring intelligent and sustainable aviation.
-- 🚀 Transforming engineering concepts into practical solutions.
-
 <br clear="all"/>
 
 <div align="center">
 
-> *From the atmosphere to the cosmos — engineering beyond boundaries.*
+### From the atmosphere to the cosmos — engineering beyond boundaries.
 
 </div>
 
 ---
 
-<!-- ENGINEERING INTERESTS -->
+## 🚀 Engineering Interests
 
-## 🚀 Mission Domains | Engineering Interests
-
-<div align="center">
-
-| 🌠 Domain | 🔬 Areas of Exploration |
+| Domain | Areas of Interest |
 |:---|:---|
-| 🛰️ **Space Systems** | Satellite constellations, orbital mechanics, communications |
-| ✈️ **Aeronautics** | Aircraft design, flight mechanics, aerodynamics |
+| 🛰️ **Space Systems** | Satellite constellations, orbital mechanics and communications |
+| ✈️ **Aeronautics** | Aircraft design, flight mechanics and aerodynamics |
 | ⚙️ **Structural Engineering** | Finite element analysis, stress and thermal analysis |
-| 🔧 **Aviation Technology** | Aircraft maintenance, airworthiness, fleet operations |
+| 🚁 **Aviation Technology** | Aircraft maintenance, airworthiness and fleet operations |
 | 🏭 **Aerospace Manufacturing** | CAD, tooling, assembly and quality engineering |
 | 📊 **Engineering Innovation** | Industry 4.0, optimization and computational analysis |
 
-</div>
-
 ---
-
-<!-- TECHNOLOGY STACK -->
 
 ## 🛠️ Engineering Toolkit
 
@@ -88,10 +70,10 @@ Interested in transforming engineering concepts into practical solutions through
 ### 🔷 Computer-Aided Design
 
 ![CATIA](https://img.shields.io/badge/CATIA_V5-005386?style=for-the-badge)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-EF4444?style=for-the-badge)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-DC2626?style=for-the-badge)
 ![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autocad&logoColor=white)
 
-### 🔶 Engineering Simulation & Analysis
+### 🔶 Computational Simulation & Analysis
 
 ![ANSYS APDL](https://img.shields.io/badge/ANSYS_APDL-FFB71B?style=for-the-badge&logo=ansys&logoColor=black)
 ![ANSYS Fluent](https://img.shields.io/badge/ANSYS_Fluent-F97316?style=for-the-badge&logo=ansys&logoColor=white)
@@ -101,7 +83,7 @@ Interested in transforming engineering concepts into practical solutions through
 ### 🟣 Space Systems & Research
 
 ![TAT-C](https://img.shields.io/badge/TAT--C-8B5CF6?style=for-the-badge)
-![SPSS](https://img.shields.io/badge/IBM_SPSS-2563EB?style=for-the-badge&logo=ibm&logoColor=white)
+![IBM SPSS](https://img.shields.io/badge/IBM_SPSS-2563EB?style=for-the-badge&logo=ibm&logoColor=white)
 
 ### 🟢 Aviation & Quality Engineering
 
@@ -114,9 +96,7 @@ Interested in transforming engineering concepts into practical solutions through
 
 ---
 
-<!-- ACADEMIC PROJECTS -->
-
-## 🪐 Mission Archive | Academic Projects
+## 🛰️ Academic Projects
 
 <table>
 <tr>
@@ -124,35 +104,40 @@ Interested in transforming engineering concepts into practical solutions through
 
 <h3>🛰️ KOPI-BAHN</h3>
 
-<img src="https://img.shields.io/badge/SPACE-SYSTEMS-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SPACE-SYSTEMS-7C3AED?style=for-the-badge"/>
 
-**Space-Based AI Computing Constellation**
+<p><b>Space-Based AI Computing Constellation</b></p>
 
-- LEO satellite constellation
-- Satellite communications
-- Ground station contact windows
-- X-Band and S-Band link budgets
-- Telemetry, Tracking & Command
+<ul>
+<li>LEO satellite constellation architecture</li>
+<li>Satellite communications</li>
+<li>Ground station contact windows</li>
+<li>X-Band and S-Band link budgets</li>
+<li>Telemetry, Tracking & Command</li>
+</ul>
 
-![TAT-C](https://img.shields.io/badge/TAT--C-7C3AED?style=flat-square)
+<img src="https://img.shields.io/badge/TAT--C-7C3AED?style=flat-square"/>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>⚙️ Aero Turbine Disc</h3>
 
-<img src="https://img.shields.io/badge/STRUCTURAL-ENGINEERING-F97316?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STRUCTURAL-ENGINEERING-EA580C?style=for-the-badge"/>
 
-**Design and Dynamic Stress Optimization**
+<p><b>Design and Dynamic Stress Optimization</b></p>
 
-- Turbine disc geometry
-- Finite element analysis
-- Centrifugal loading
-- Thermal gradients
-- Material optimization
+<ul>
+<li>High-pressure turbine disc geometry</li>
+<li>Finite element analysis</li>
+<li>Centrifugal rotational loading</li>
+<li>Thermal gradients</li>
+<li>Material comparison and optimization</li>
+</ul>
 
-![CATIA](https://img.shields.io/badge/CATIA-0284C7?style=flat-square)
-![ANSYS](https://img.shields.io/badge/ANSYS-FBBF24?style=flat-square)
+<img src="https://img.shields.io/badge/CATIA-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/ANSYS-FBBF24?style=flat-square"/>
 
 </td>
 </tr>
@@ -164,13 +149,15 @@ Interested in transforming engineering concepts into practical solutions through
 
 <img src="https://img.shields.io/badge/RESEARCH-%26_INNOVATION-059669?style=for-the-badge"/>
 
-**Industry 4.0 Adoption in Singapore's Aerospace Sector**
+<p><b>Industry 4.0 Adoption in Singapore's Aerospace Sector</b></p>
 
 Comparative research into technology adoption across the aerospace aftermarket sector, supported by statistical analysis, linear regression and descriptive statistics.
 
-![SPSS](https://img.shields.io/badge/IBM_SPSS-2563EB?style=flat-square)
-![Research](https://img.shields.io/badge/Research-9333EA?style=flat-square)
-![Industry 4.0](https://img.shields.io/badge/Industry_4.0-059669?style=flat-square)
+<br/><br/>
+
+<img src="https://img.shields.io/badge/IBM_SPSS-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Research-9333EA?style=flat-square"/>
+<img src="https://img.shields.io/badge/Industry_4.0-059669?style=flat-square"/>
 
 </td>
 </tr>
@@ -178,9 +165,7 @@ Comparative research into technology adoption across the aerospace aftermarket s
 
 ---
 
-<!-- PLANNED PROJECTS -->
-
-## 🔭 Upcoming Missions | Portfolio Demonstrations
+## 🔬 Upcoming Engineering Projects
 
 <table>
 <tr>
@@ -188,30 +173,35 @@ Comparative research into technology adoption across the aerospace aftermarket s
 
 <h3>🚁 RotorTrack</h3>
 
-![Status](https://img.shields.io/badge/STATUS-PLANNED-F59E0B?style=flat-square)
+<img src="https://img.shields.io/badge/STATUS-PLANNED-F59E0B?style=flat-square"/>
 
-**Helicopter Fleet Maintenance Management**
+<p><b>Helicopter Fleet Maintenance Management</b></p>
 
-- Fleet operations dashboard
-- Digital flight logbook
-- Component lifecycle tracking
-- Maintenance scheduling
-- Inspection workflows
+<ul>
+<li>Fleet operations dashboard</li>
+<li>Digital flight logbook</li>
+<li>Component lifecycle tracking</li>
+<li>Maintenance scheduling</li>
+<li>Inspection workflows</li>
+</ul>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>🛠️ AeroQual</h3>
 
-![Status](https://img.shields.io/badge/STATUS-PLANNED-F59E0B?style=flat-square)
+<img src="https://img.shields.io/badge/STATUS-PLANNED-F59E0B?style=flat-square"/>
 
-**Aircraft Assembly & Quality Management**
+<p><b>Aircraft Assembly & Quality Management</b></p>
 
-- Interactive tooling designs
-- Mechanical assembly workflows
-- Dimensional inspection
-- Defect management
-- Quality analytics
+<ul>
+<li>Interactive tooling designs</li>
+<li>Mechanical assembly workflows</li>
+<li>Dimensional inspection</li>
+<li>Defect management</li>
+<li>Quality analytics</li>
+</ul>
 
 </td>
 </tr>
@@ -219,47 +209,20 @@ Comparative research into technology adoption across the aerospace aftermarket s
 
 ---
 
-<!-- GITHUB ANALYTICS -->
-
 ## 📡 Mission Control | GitHub Analytics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Pranav-Aerospace&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0&icon_color=22D3EE&ring_color=8B5CF6"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Pranav-Aerospace&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&icon_color=A78BFA&ring_color=22D3EE"/>
 
-<img width="48%" src="https://streak-stats.demolab.com?user=Pranav-Aerospace&hide_border=true&background=0D1117&ring=8B5CF6&fire=F97316&currStreakLabel=22D3EE&sideLabels=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8"/>
-
-<br/><br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav-Aerospace&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0"/>
+<img width="48%" src="https://streak-stats.demolab.com?user=Pranav-Aerospace&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8&sideLabels=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8"/>
 
 <br/><br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pranav-Aerospace&bg_color=0D1117&color=A78BFA&line=22D3EE&point=F97316&area=true&area_color=7C3AED&hide_border=true&custom_title=Engineering%20Activity%20Trajectory"/>
-
 </div>
 
 ---
 
-<!-- GITHUB CONTRIBUTION ANIMATION -->
-
-## 🌠 Contribution Galaxy
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pranav-Aerospace/Pranav-Aerospace/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pranav-Aerospace/Pranav-Aerospace/output/github-contribution-grid-snake.svg"/>
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Pranav-Aerospace/Pranav-Aerospace/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-</div>
-
----
-
-<!-- SOCIAL CONNECTIONS -->
-
-## 🌍 Establish Communication
+## 🌐 Connect With Me
 
 <div align="center">
 
@@ -272,28 +235,26 @@ Comparative research into technology adoption across the aerospace aftermarket s
 </a>
 
 <a href="https://pranav-inamdar-aerospace-ybjcgwp.gamma.site/">
-<img src="https://img.shields.io/badge/🌐_Portfolio-8B5CF6?style=for-the-badge&logoColor=white" alt="Gamma Portfolio"/>
+<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
 <br/><br/>
 
-![Location](https://img.shields.io/badge/📍_Singapore-DC2626?style=flat-square)
-![Focus](https://img.shields.io/badge/🚀_Focus-Aerospace_Innovation-7C3AED?style=flat-square)
+![Location](https://img.shields.io/badge/📍_Singapore-EF4444?style=flat-square)
+![Focus](https://img.shields.io/badge/✈_Aerospace_Innovation-2563EB?style=flat-square)
 
 </div>
 
 ---
 
-<!-- COSMIC FOOTER -->
-
 <div align="center">
 
 <h2>✦ Imagine. Design. Simulate. Innovate. ✦</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=16&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=The+Sky+Is+Not+the+Limit;Engineering+Beyond+Boundaries;The+Universe+Awaits+Exploration"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=17&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=The+Sky+Is+Not+the+Limit;Engineering+Beyond+Boundaries;Designing+the+Future+of+Flight"/>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,25:090979,50:6D28D9,75:0284C7,100:22D3EE&height=150&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:1E3A8A,50:2563EB,75:0891B2,100:7C3AED&height=140&section=footer"/>
 
 </div>
